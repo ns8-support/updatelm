@@ -13,6 +13,7 @@
   <img src="https://img.shields.io/badge/ОС-Windows_10_|_11-blue?style=for-the-badge&logo=windows" alt="Windows">
   <img src="https://img.shields.io/badge/Архитектура-x64-2d8e4e?style=for-the-badge" alt="x64">
   <img src="https://img.shields.io/github/v/release/ns8-support/updatelm?style=for-the-badge&label=Релиз&color=orange" alt="Релиз">
+  <img src="https://img.shields.io/github/downloads/ns8-support/updatelm/total?style=for-the-badge&label=Загрузки&color=brightgreen&logo=github" alt="Загрузки">
   <img src="https://img.shields.io/badge/Лицензия-MIT-yellow?style=for-the-badge" alt="MIT">
 </p>
 
@@ -237,7 +238,7 @@ copies or substantial portions of the Software.
 </p>
 
 <p align="center">
-  <a href="../../releases">
-    <img src="https://img.shields.io/github/downloads/ns8-support/updatelm/total?style=for-the-badge&logo=github&label=Загрузок" alt="Downloads">
+  <a href="https://github.com/ns8-support/updatelm/releases">
+    <img src="https://img.shields.io/github/downloads/ns8-support/updatelm/total?style=for-the-badge&logo=github&label=Скачать%20последнюю%20версию&color=brightgreen" alt="Скачать релиз">
   </a>
 </p>
