@@ -10,11 +10,11 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/ОС-Windows_10_|_11-blue?style=for-the-badge&logo=windows" alt="Windows">
-  <img src="https://img.shields.io/badge/Архитектура-x64-2d8e4e?style=for-the-badge" alt="x64">
-  <img src="https://img.shields.io/github/v/release/ns8-support/updatelm?style=for-the-badge&label=Релиз&color=orange" alt="Релиз">
-  <img src="https://img.shields.io/github/downloads/ns8-support/updatelm/total?style=for-the-badge&label=Загрузки&color=brightgreen&logo=github" alt="Загрузки">
-  <img src="https://img.shields.io/badge/Лицензия-MIT-yellow?style=for-the-badge" alt="MIT">
+  <img src="https://img.shields.io/badge/OS-Windows_10_|_11-blue?style=for-the-badge&logo=windows" alt="Windows">
+  <img src="https://img.shields.io/badge/Arch-x64-2d8e4e?style=for-the-badge" alt="x64">
+  <img src="https://img.shields.io/github/v/release/ns8-support/updatelm?style=for-the-badge&label=Release&color=orange" alt="Release">
+  <img src="https://img.shields.io/github/downloads/ns8-support/updatelm/total?style=for-the-badge&label=Downloads&color=brightgreen&logo=github" alt="Downloads">
+  <img src="https://img.shields.io/badge/License-MIT-yellow?style=for-the-badge" alt="MIT">
 </p>
 
 <p align="center">
@@ -239,6 +239,6 @@ copies or substantial portions of the Software.
 
 <p align="center">
   <a href="https://github.com/ns8-support/updatelm/releases">
-    <img src="https://img.shields.io/github/downloads/ns8-support/updatelm/total?style=for-the-badge&logo=github&label=Скачать%20последнюю%20версию&color=brightgreen" alt="Скачать релиз">
+    <img src="https://img.shields.io/badge/Download-Latest_Release-brightgreen?style=for-the-badge&logo=github&labelColor=2d8e4e" alt="Download Latest Release">
   </a>
 </p>
